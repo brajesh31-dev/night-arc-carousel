@@ -36,12 +36,13 @@ jobs:
           python twine-gallery/test/browser.py
           python arc-carousel-gallery/test/browser.py
           python scroll-3d-slider/test/browser.py
+          python infinite-image-spin/test/browser.py
       - if: github.event_name != 'pull_request'
         run: |
           mkdir _site
           cp index.html site.css llms.txt _site/
-          cp -R curved-carousel logo-3d-carousel modern-carousel product-selection flowstack-gallery video-slide-show cms-editorial-video multiimage-carousel video-flow-carousel twine-gallery arc-carousel-gallery scroll-3d-slider _site/
-          rm -rf _site/curved-carousel/test _site/logo-3d-carousel/test _site/modern-carousel/test _site/product-selection/test _site/flowstack-gallery/test _site/video-slide-show/test _site/cms-editorial-video/test _site/multiimage-carousel/test _site/video-flow-carousel/test _site/twine-gallery/test _site/arc-carousel-gallery/test _site/scroll-3d-slider/test
+          cp -R curved-carousel logo-3d-carousel modern-carousel product-selection flowstack-gallery video-slide-show cms-editorial-video multiimage-carousel video-flow-carousel twine-gallery arc-carousel-gallery scroll-3d-slider infinite-image-spin _site/
+          rm -rf _site/curved-carousel/test _site/logo-3d-carousel/test _site/modern-carousel/test _site/product-selection/test _site/flowstack-gallery/test _site/video-slide-show/test _site/cms-editorial-video/test _site/multiimage-carousel/test _site/video-flow-carousel/test _site/twine-gallery/test _site/arc-carousel-gallery/test _site/scroll-3d-slider/test _site/infinite-image-spin/test
           printf '%s\n' "$GITHUB_SHA" > _site/revision.txt
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v5
