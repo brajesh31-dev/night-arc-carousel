@@ -31,12 +31,13 @@ jobs:
           python flowstack-gallery/test/browser.py
           python video-slide-show/test/browser.py
           python cms-editorial-video/test/browser.py
+          python multiimage-carousel/test/browser.py
       - if: github.event_name != 'pull_request'
         run: |
           mkdir _site
           cp index.html site.css llms.txt _site/
-          cp -R curved-carousel logo-3d-carousel modern-carousel product-selection flowstack-gallery video-slide-show cms-editorial-video _site/
-          rm -rf _site/curved-carousel/test _site/logo-3d-carousel/test _site/modern-carousel/test _site/product-selection/test _site/flowstack-gallery/test _site/video-slide-show/test _site/cms-editorial-video/test
+          cp -R curved-carousel logo-3d-carousel modern-carousel product-selection flowstack-gallery video-slide-show cms-editorial-video multiimage-carousel _site/
+          rm -rf _site/curved-carousel/test _site/logo-3d-carousel/test _site/modern-carousel/test _site/product-selection/test _site/flowstack-gallery/test _site/video-slide-show/test _site/cms-editorial-video/test _site/multiimage-carousel/test
           printf '%s\n' "$GITHUB_SHA" > _site/revision.txt
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v5
