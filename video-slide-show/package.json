@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/video-slide-show",
+  "version": "1.0.0",
+  "description": "A layered short-form video carousel with five original demo clips.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./video-slide-show.js",
+    "./style.css": "./video-slide-show.css",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "video-slide-show.js",
+    "video-slide-show.css",
+    "showcase.html",
+    "full.html",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/night-arc-carousel.git",
+    "directory": "video-slide-show"
+  }
+}
