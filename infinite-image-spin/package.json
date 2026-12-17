@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/infinite-image-spin",
+  "version": "1.0.0",
+  "description": "A dark modular grid of original mark cards with vertical 3D roll effects.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./infinite-image-spin.js",
+    "./style.css": "./infinite-image-spin.css",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "infinite-image-spin.js",
+    "infinite-image-spin.css",
+    "showcase.html",
+    "full.html",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/night-arc-carousel.git",
+    "directory": "infinite-image-spin"
+  }
+}
