@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/scroll-3d-slider",
+  "version": "1.0.0",
+  "description": "A dark scroll-driven portrait slider with five motion presets.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./scroll-3d-slider.js",
+    "./style.css": "./scroll-3d-slider.css",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "scroll-3d-slider.js",
+    "scroll-3d-slider.css",
+    "showcase.html",
+    "full.html",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/night-arc-carousel.git",
+    "directory": "scroll-3d-slider"
+  }
+}
