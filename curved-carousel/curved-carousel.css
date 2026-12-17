@@ -1,0 +1,20 @@
+*{box-sizing:border-box}body{margin:0;background:#000;color:white;font:13px/1.4 system-ui,sans-serif}
+curved-carousel{display:block;position:relative;min-height:100svh;background:#000;color:#fff;overflow:hidden}
+curved-carousel [data-track]{height:100svh;min-height:260px;position:relative;overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none}
+curved-carousel[data-drag] [data-track]{cursor:grabbing}
+curved-carousel ol{margin:0;padding:0;list-style:none;position:absolute;inset:0}
+curved-carousel li{position:absolute;top:50%;left:50%;visibility:hidden;width:clamp(126px,15.6vw,185px);aspect-ratio:185/250;will-change:transform}
+curved-carousel[data-ready] li[data-visible=true]{visibility:visible}
+curved-carousel figure{margin:0;width:100%;height:100%;position:relative;overflow:hidden;border-radius:8px;background:#101734;isolation:isolate}
+curved-carousel figure:after{content:"";position:absolute;inset:60% 0 0;background:linear-gradient(transparent,#000c 90%);pointer-events:none}
+curved-carousel img{width:100%;height:100%;object-fit:cover;display:block;user-select:none;pointer-events:none}
+curved-carousel figcaption{position:absolute;z-index:1;inset:auto 10px 9px;display:flex;justify-content:space-between;gap:4px;font:500 11px/1.2 system-ui,sans-serif;color:#fff}
+curved-carousel figcaption span+span{font-variant-numeric:tabular-nums}
+curved-carousel [data-control]{position:absolute;display:flex;gap:4px;bottom:9px;left:50%;transform:translateX(-50%);opacity:0;transition:opacity .15s}
+curved-carousel:is(:hover,:focus-within) [data-control]{opacity:1}
+curved-carousel button{border:1px solid #ffffff46;padding:5px 9px;color:white;background:#151515;border-radius:16px;font:inherit;cursor:pointer}
+curved-carousel button:disabled{opacity:.55;cursor:default}
+curved-carousel :focus-visible{outline:2px solid #8fa3f0;outline-offset:-2px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(hover:none){curved-carousel [data-control]{opacity:1}}
+@media(prefers-reduced-motion:reduce){curved-carousel *{transition:none!important}}
