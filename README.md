@@ -15,6 +15,7 @@ Browser-native image components with original editorial artwork. The light colle
 | [Video Flow Carousel](video-flow-carousel/) | Portrait reels in a touch-friendly strip with individual play controls. |
 | [Twine Gallery](twine-gallery/) | Swinging image and video cards attached to a curved twine. |
 | [Arc Carousel Gallery](arc-carousel-gallery/) | Original sneaker photographs on a convex, flat, or concave track. |
+| [Scroll 3D Slider](scroll-3d-slider/) | Six warm editorial portraits and selectable transition effects. |
 
 ## Run locally
 Serve the repository root with `python -m http.server 8765` and open the index. For browser checks, install the requirements and Playwright Chromium, then run `python curved-carousel/test/browser.py` against the local server. The GitHub Pages workflow tests before deploying.
