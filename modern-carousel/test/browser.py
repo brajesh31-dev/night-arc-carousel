@@ -1,0 +1,31 @@
+import os
+from playwright.sync_api import sync_playwright, expect
+BASE="http://127.0.0.1:8765/modern-carousel/"
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path=os.environ.get("CHROMIUM_EXECUTABLE"),args=["--no-sandbox"])
+    d=b.new_page(viewport={"width":1186,"height":700})
+    d.goto(BASE+"full.html")
+    c=d.locator("modern-carousel")
+    expect(c).to_have_attribute("data-index","1")
+    assert d.locator("[data-shell]").bounding_box()["width"]==482
+    assert d.locator("img").evaluate_all("(xs)=>xs.length===3 && xs.every(i=>i.complete && i.naturalWidth===900)")
+    d.get_by_role("button",name="Next slide").click()
+    expect(c).to_have_attribute("data-index","2")
+    assert d.locator("[data-stage] figure").nth(1).evaluate("(e)=>getComputedStyle(e).transitionDuration !== '0s'")
+    d.locator("[data-stage]").focus()
+    d.keyboard.press("ArrowLeft")
+    expect(c).to_have_attribute("data-index","1")
+    d.keyboard.press("ArrowLeft")
+    expect(c).to_have_attribute("data-index","3")
+    d.mouse.move(750,340);d.mouse.down();d.mouse.move(500,340,steps=12);d.mouse.up()
+    expect(c).to_have_attribute("data-index","1")
+    a=b.new_page()
+    a.goto(BASE+"showcase.html")
+    expect(a.locator("modern-carousel")).to_have_attribute("data-index","2",timeout=5500)
+    m=b.new_page(viewport={"width":390,"height":844},has_touch=True,is_mobile=True,reduced_motion="reduce")
+    m.goto(BASE+"showcase.html")
+    expect(m.get_by_role("button",name="Play autoplay")).to_be_disabled()
+    m.get_by_role("button",name="Next slide").tap()
+    expect(m.locator("modern-carousel")).to_have_attribute("data-index","2")
+    assert m.evaluate("document.documentElement.scrollWidth===innerWidth")
+    print("Modern Carousel original photos, fade, wraparound, drag, autoplay, keyboard and touch verified.")
