@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/arc-carousel-gallery",
+  "version": "1.0.0",
+  "description": "A bendable three-dimensional sneaker carousel with original campaign photos.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./arc-carousel-gallery.js",
+    "./style.css": "./arc-carousel-gallery.css",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "arc-carousel-gallery.js",
+    "arc-carousel-gallery.css",
+    "showcase.html",
+    "full.html",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/night-arc-carousel.git",
+    "directory": "arc-carousel-gallery"
+  }
+}
