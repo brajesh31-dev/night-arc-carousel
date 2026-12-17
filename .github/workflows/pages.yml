@@ -27,12 +27,13 @@ jobs:
           python curved-carousel/test/browser.py
           python logo-3d-carousel/test/browser.py
           python modern-carousel/test/browser.py
+          python product-selection/test/browser.py
       - if: github.event_name != 'pull_request'
         run: |
           mkdir _site
           cp index.html site.css llms.txt _site/
-          cp -R curved-carousel logo-3d-carousel modern-carousel _site/
-          rm -rf _site/curved-carousel/test _site/logo-3d-carousel/test _site/modern-carousel/test
+          cp -R curved-carousel logo-3d-carousel modern-carousel product-selection _site/
+          rm -rf _site/curved-carousel/test _site/logo-3d-carousel/test _site/modern-carousel/test _site/product-selection/test
           printf '%s\n' "$GITHUB_SHA" > _site/revision.txt
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v5
