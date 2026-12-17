@@ -11,6 +11,7 @@ Browser-native image components with original editorial artwork. The light colle
 | [Flowstack Gallery](flowstack-gallery/) | Angled editorial photos that move between overlapping stacks. |
 | [Video Slide Show](video-slide-show/) | Layered vertical clips with muted autoplay and opt-in sound. |
 | [CMS Editorial Video](cms-editorial-video/) | Data-driven video stories with a white stage and editorial captions. |
+| [MultiImage Carousel](multiimage-carousel/) | Wide landscape carousel with dots, arrows and configurable transitions. |
 
 ## Run locally
 Serve the repository root with `python -m http.server 8765` and open the index. For browser checks, install the requirements and Playwright Chromium, then run `python curved-carousel/test/browser.py` against the local server. The GitHub Pages workflow tests before deploying.
