@@ -1,0 +1,11 @@
+{
+  "name": "@brajesh31-dev/curved-carousel",
+  "version": "1.0.0",
+  "description": "A momentum-driven curved carousel with original blue editorial photography.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {".": "./curved-carousel.js","./style.css": "./curved-carousel.css","./assets/*":"./assets/*"},
+  "files": ["curved-carousel.js","curved-carousel.css","showcase.html","full.html","assets","README.md","LICENSE"],
+  "publishConfig": {"registry":"https://npm.pkg.github.com"},
+  "repository": {"type":"git","url":"git+https://github.com/brajesh31-dev/night-arc-carousel.git","directory":"curved-carousel"}
+}
