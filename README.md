@@ -1,2 +1,13 @@
-# night-arc-carousel
-Curved momentum carousel with original cobalt editorial imagery and accessible controls.
+# Night Arc Carousel
+
+Browser-native image components with original editorial artwork. The light collection presents a compact playable demo for each component and a separate full-screen view.
+
+| Component | Interaction |
+| --- | --- |
+| [Curved Carousel](curved-carousel/) | Circular image track with momentum, optional autoplay, keyboard controls, and a reduced-motion setting. |
+
+## Run locally
+Serve the repository root with `python -m http.server 8765` and open the index. For browser checks, install the requirements and Playwright Chromium, then run `python curved-carousel/test/browser.py` against the local server. The GitHub Pages workflow tests before deploying.
+
+## Source
+Each component stores its own markup, styles, custom-element module, and characterful artwork. The eight flagship pictures are original generated artwork; the thumbnails are not linked to outside assets.
