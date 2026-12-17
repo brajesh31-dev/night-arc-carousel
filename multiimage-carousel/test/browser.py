@@ -1,0 +1,27 @@
+import os
+from playwright.sync_api import sync_playwright, expect
+BASE="http://127.0.0.1:8765/multiimage-carousel/"
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path=os.environ.get("CHROMIUM_EXECUTABLE"),args=["--no-sandbox"])
+    d=b.new_page(viewport={"width":1186,"height":700})
+    d.goto(BASE+"full.html")
+    root=d.locator("multiimage-carousel")
+    expect(root).to_have_attribute("data-index","1")
+    assert d.locator("img").evaluate_all("(xs)=>xs.length===3&&xs.every(i=>i.complete&&i.naturalWidth===1080)")
+    d.get_by_role("button",name="Go to slide 3").click()
+    expect(root).to_have_attribute("data-index","3")
+    expect(d.locator("[data-count]")).to_have_text("3 / 3")
+    d.get_by_role("region",name="Landscape carousel").focus()
+    d.keyboard.press("ArrowRight")
+    expect(root).to_have_attribute("data-index","1")
+    d.mouse.move(780,400);d.mouse.down();d.mouse.move(450,400,steps=12);d.mouse.up()
+    expect(root).to_have_attribute("data-index","2")
+    a=b.new_page();a.goto(BASE+"showcase.html")
+    expect(a.locator("multiimage-carousel")).to_have_attribute("data-index","2",timeout=6000)
+    m=b.new_page(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="reduce")
+    m.goto(BASE+"showcase.html")
+    expect(m.locator("multiimage-carousel")).to_have_attribute("data-index","1")
+    m.get_by_role("button",name="Next slide").tap()
+    expect(m.locator("[data-count]")).to_have_text("2 / 3")
+    assert m.evaluate("document.documentElement.scrollWidth===innerWidth")
+    print("Three landscape images, counter, dots, wrap, drag, autoplay, and mobile verified.")
