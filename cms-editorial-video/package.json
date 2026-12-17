@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/cms-editorial-video",
+  "version": "1.0.0",
+  "description": "A data-driven, layered editorial video carousel with original demo clips.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./cms-editorial-video.js",
+    "./style.css": "./cms-editorial-video.css",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "cms-editorial-video.js",
+    "cms-editorial-video.css",
+    "showcase.html",
+    "full.html",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/night-arc-carousel.git",
+    "directory": "cms-editorial-video"
+  }
+}
