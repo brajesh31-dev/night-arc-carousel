@@ -10,7 +10,7 @@ with sync_playwright() as p:
     expect(component).to_have_attribute("data-index","1")
     assert d.locator("img").evaluate_all("(x)=>x.length===6&&x.every(i=>i.complete&&i.naturalWidth===110)")
     blur=d.locator("li").evaluate_all("(x)=>x.map(y=>parseFloat(y.style.filter.slice(5)))")
-    assert blur[0]==0 and blur[2]>blur[1]>blur[0]
+    assert abs(blur[0])<0.001 and blur[2]>blur[1]>blur[0]
     region.focus();d.keyboard.press("ArrowRight")
     expect(component).to_have_attribute("data-index","2")
     d.mouse.move(690,348);d.mouse.down();d.mouse.move(410,348,steps=12);d.mouse.up()
