@@ -8,6 +8,7 @@ Browser-native image components with original editorial artwork. The light colle
 | [Logo 3D Carousel](logo-3d-carousel/) | Infinite wordmark strip with progressive edge blur and scale. |
 | [Modern Carousel](modern-carousel/) | Minimal three-slide film-photo carousel with crossfading images. |
 | [Product Selection](product-selection/) | Editorial object cards with portrait photos, hover captions and native scrolling. |
+| [Flowstack Gallery](flowstack-gallery/) | Angled editorial photos that move between overlapping stacks. |
 
 ## Run locally
 Serve the repository root with `python -m http.server 8765` and open the index. For browser checks, install the requirements and Playwright Chromium, then run `python curved-carousel/test/browser.py` against the local server. The GitHub Pages workflow tests before deploying.
