@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/modern-carousel",
+  "version": "1.0.0",
+  "description": "A compact coastal film carousel with crossfades and right-aligned controls.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./modern-carousel.js",
+    "./style.css": "./modern-carousel.css",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "modern-carousel.js",
+    "modern-carousel.css",
+    "showcase.html",
+    "full.html",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/night-arc-carousel.git",
+    "directory": "modern-carousel"
+  }
+}
