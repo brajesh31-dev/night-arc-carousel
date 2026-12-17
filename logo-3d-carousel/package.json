@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/logo-3d-carousel",
+  "version": "1.0.0",
+  "description": "An infinite logo strip with progressively smaller, fading and blurred edges.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./logo-3d-carousel.js",
+    "./style.css": "./logo-3d-carousel.css",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "logo-3d-carousel.js",
+    "logo-3d-carousel.css",
+    "showcase.html",
+    "full.html",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/night-arc-carousel.git",
+    "directory": "logo-3d-carousel"
+  }
+}
