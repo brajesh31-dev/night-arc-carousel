@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/twine-gallery",
+  "version": "1.0.0",
+  "description": "Spring-driven hanging image and video cards on an arcing line.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./twine-gallery.js",
+    "./style.css": "./twine-gallery.css",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "twine-gallery.js",
+    "twine-gallery.css",
+    "showcase.html",
+    "full.html",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/night-arc-carousel.git",
+    "directory": "twine-gallery"
+  }
+}
