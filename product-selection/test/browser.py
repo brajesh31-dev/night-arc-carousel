@@ -1,0 +1,30 @@
+import os
+from playwright.sync_api import sync_playwright, expect
+BASE="http://127.0.0.1:8765/product-selection/"
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path=os.environ.get("CHROMIUM_EXECUTABLE"),args=["--no-sandbox"])
+    d=b.new_page(viewport={"width":1186,"height":700},reduced_motion="reduce")
+    d.goto(BASE+"full.html")
+    root=d.locator("product-selection")
+    back=d.get_by_role("button",name="Previous products"); nxt=d.get_by_role("button",name="Next products")
+    expect(back).to_be_disabled()
+    expect(root).to_have_attribute("data-index","1")
+    assert d.locator("img").evaluate_all("(xs)=>xs.length===5 && xs.every(i=>i.complete && i.naturalWidth===540)")
+    assert abs(d.locator("[data-product]").first.bounding_box()["width"]-364)<5
+    nxt.click();expect(root).to_have_attribute("data-index","2")
+    nxt.click();expect(root).to_have_attribute("data-index","3")
+    expect(nxt).to_be_disabled()
+    chair=d.get_by_role("link",name="Oak Crescent",exact=False)
+    chair.focus()
+    expect(chair.locator("[data-more]")).to_have_css("opacity","1")
+    chair.press("Enter")
+    assert d.url.endswith("#oak-crescent")
+    a=b.new_page()
+    a.goto(BASE+"showcase.html")
+    expect(a.locator("product-selection")).to_have_attribute("data-index","2",timeout=6000)
+    m=b.new_page(viewport={"width":390,"height":844},has_touch=True,is_mobile=True,reduced_motion="reduce")
+    m.goto(BASE+"showcase.html")
+    m.get_by_role("button",name="Next products").tap()
+    expect(m.locator("product-selection")).to_have_attribute("data-index","2")
+    assert m.evaluate("document.documentElement.scrollWidth===innerWidth")
+    print("Product Selection: 5 originals, desktop layout, endpoints, anchor, autoplay and mobile tested.")
