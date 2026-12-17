@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/video-flow-carousel",
+  "version": "1.0.0",
+  "description": "A white-stage portrait reel strip with original media and per-clip controls.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./video-flow-carousel.js",
+    "./style.css": "./video-flow-carousel.css",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "video-flow-carousel.js",
+    "video-flow-carousel.css",
+    "showcase.html",
+    "full.html",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/night-arc-carousel.git",
+    "directory": "video-flow-carousel"
+  }
+}
