@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/flowstack-gallery",
+  "version": "1.0.0",
+  "description": "A perspective photo gallery with original fashion images and layered stacks.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./flowstack-gallery.js",
+    "./style.css": "./flowstack-gallery.css",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "flowstack-gallery.js",
+    "flowstack-gallery.css",
+    "showcase.html",
+    "full.html",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/night-arc-carousel.git",
+    "directory": "flowstack-gallery"
+  }
+}
