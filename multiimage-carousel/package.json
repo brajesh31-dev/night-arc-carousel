@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/multiimage-carousel",
+  "version": "1.0.0",
+  "description": "A landscape slideshow with configurable transitions and original images.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./multiimage-carousel.js",
+    "./style.css": "./multiimage-carousel.css",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "multiimage-carousel.js",
+    "multiimage-carousel.css",
+    "showcase.html",
+    "full.html",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/night-arc-carousel.git",
+    "directory": "multiimage-carousel"
+  }
+}
