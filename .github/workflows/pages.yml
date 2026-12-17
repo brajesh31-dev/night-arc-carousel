@@ -25,12 +25,13 @@ jobs:
           python -m http.server 8765 --bind 127.0.0.1 &
           until curl --fail --silent http://127.0.0.1:8765/ >/dev/null; do sleep 1; done
           python curved-carousel/test/browser.py
+          python logo-3d-carousel/test/browser.py
       - if: github.event_name != 'pull_request'
         run: |
           mkdir _site
           cp index.html site.css llms.txt _site/
-          cp -R curved-carousel _site/
-          rm -rf _site/curved-carousel/test
+          cp -R curved-carousel logo-3d-carousel _site/
+          rm -rf _site/curved-carousel/test _site/logo-3d-carousel/test
           printf '%s\n' "$GITHUB_SHA" > _site/revision.txt
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v5
