@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/product-selection",
+  "version": "1.0.0",
+  "description": "An editorial furniture selection scroller with original portrait photography.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./product-selection.js",
+    "./style.css": "./product-selection.css",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "product-selection.js",
+    "product-selection.css",
+    "showcase.html",
+    "full.html",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/night-arc-carousel.git",
+    "directory": "product-selection"
+  }
+}
