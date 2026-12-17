@@ -1,0 +1,5 @@
+# Night Arc Carousel
+
+Browser custom elements for interactive imagery with full and compact previews. The flagship is a curved, looping carousel with original blue editorial artwork.
+- [Source](https://github.com/brajesh31-dev/night-arc-carousel)
+- [Gallery](https://brajesh31-dev.github.io/night-arc-carousel/)
